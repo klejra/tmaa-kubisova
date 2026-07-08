@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Scale the whole logo down around the center (54,54) -->
+    <group android:pivotX="54" android:pivotY="54"
+        android:scaleX="0.8" android:scaleY="0.8">
+
+        <!-- TOP arrow points RIGHT -->
+        <path android:fillColor="#000000"
+            android:pathData="M62,42 L82,42 L82,49 L62,49 Z" />
+        <path android:fillColor="#000000"
+            android:pathData="M80,36 L98,45.5 L80,55 Z" />
+        <path android:fillColor="#000000"
+            android:pathData="M10,42 L30,42 L30,49 L10,49 Z" />
+
+        <!-- BOTTOM arrow points LEFT -->
+        <path android:fillColor="#000000"
+            android:pathData="M46,59 L26,59 L26,66 L46,66 Z" />
+        <path android:fillColor="#000000"
+            android:pathData="M28,53 L10,62.5 L28,72 Z" />
+        <path android:fillColor="#000000"
+            android:pathData="M78,59 L98,59 L98,66 L78,66 Z" />
+
+        <!-- DOLLAR sign, large, centered, in front -->
+        <group android:translateX="54" android:translateY="54">
+            <path android:fillColor="#000000"
+                android:pathData="M-2.7,-27 L2.7,-27 L2.7,27 L-2.7,27 Z" />
+            <path
+                android:strokeColor="#000000"
+                android:strokeWidth="7"
+                android:strokeLineCap="round"
+                android:fillColor="#00000000"
+                android:pathData="M12,-15 C12,-24 -3,-26 -11,-21 C-17,-16 -16,-6 -5,-3 C6,0 14,3 14,12 C14,21 -2,24 -12,18" />
+        </group>
+    </group>
+</vector>

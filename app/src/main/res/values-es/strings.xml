@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Divido</string>
+
+    <!-- Group list -->
+    <string name="groups_title">Grupos</string>
+    <string name="no_groups_yet">Aún no hay grupos</string>
+    <string name="tap_to_create_group">Toca + para crear tu primer grupo</string>
+    <string name="add_group">Añadir grupo</string>
+    <string name="delete_group">Eliminar grupo</string>
+    <string name="more_options">Más opciones</string>
+
+    <!-- Add group -->
+    <string name="new_group">Nuevo grupo</string>
+    <string name="group_details">Detalles del grupo</string>
+    <string name="expense_details">Detalles del gasto</string>
+    <string name="group_name_required_label">Nombre del grupo *</string>
+    <string name="group_name_label">Nombre del grupo</string>
+    <string name="group_name_is_required">El nombre del grupo es obligatorio</string>
+    <string name="description_optional">Descripción (opcional)</string>
+    <string name="currency">Moneda</string>
+    <string name="members">Miembros</string>
+    <string name="member_number">Miembro %1$d</string>
+    <string name="add_member">Añadir miembro</string>
+    <string name="create_group">Crear grupo</string>
+
+    <!-- Expenses list -->
+    <string name="expenses_title">Gastos</string>
+    <string name="no_expenses_yet">Aún no hay gastos</string>
+    <string name="tap_to_add_expense">Toca + para añadir el primer gasto</string>
+    <string name="add_expense">Añadir gasto</string>
+    <string name="edit_group">Editar grupo</string>
+    <string name="back_up_to_cloud">Hacer copia en la nube</string>
+    <string name="balances">Saldos</string>
+    <string name="owes">Debe</string>
+    <string name="is_owed">Le deben</string>
+    <string name="paid_by_named">Pagado por %1$s</string>
+    <string name="split_equally">Dividido en partes iguales</string>
+    <string name="split_unequally">Dividido de forma desigual</string>
+    <string name="split_between">Dividido entre</string>
+    <string name="no_split_details">No hay detalles de la división.</string>
+    <string name="edit_this_expense">Editar este gasto</string>
+    <string name="delete_expense">Eliminar gasto</string>
+    <string name="expand">Expandir</string>
+    <string name="collapse">Contraer</string>
+    <string name="unknown">Desconocido</string>
+    <string name="gets_from">recibe %1$s de %2$s</string>
+    <string name="pays_to">paga %1$s a %2$s</string>
+
+    <!-- Add / edit expense -->
+    <string name="add_expense_title">Añadir gasto</string>
+    <string name="edit_expense_title">Editar gasto</string>
+    <string name="description_required_label">Descripción *</string>
+    <string name="description_is_required">La descripción es obligatoria</string>
+    <string name="total_amount_label">Importe total *</string>
+    <string name="enter_valid_amount">Introduce un importe válido</string>
+    <string name="paid_by">Pagado por</string>
+    <string name="please_select_who_paid">Selecciona quién pagó</string>
+    <string name="split_type">Tipo de división</string>
+    <string name="equal">Igual</string>
+    <string name="unequal">Desigual</string>
+    <string name="amount">Importe</string>
+    <string name="rest">resto</string>
+    <string name="leave_blank_hint">Deja un importe en blanco para dividir el resto a partes iguales.</string>
+    <string name="add_expense_button">Añadir gasto</string>
+    <string name="save_changes">Guardar cambios</string>
+    <string name="go_back">Atrás</string>
+
+    <!-- Split validation -->
+    <string name="split_more_than_total">Los importes introducidos suman %1$s, que es más que el total de %2$s.</string>
+    <string name="split_less_than_total">Los importes suman %1$s, menos que el total de %2$s. Deja un campo en blanco para dividir el resto, o ajusta los importes.</string>
+    <string name="split_not_equal_total">Los importes suman %1$s, más que el total de %2$s.</string>
+
+    <!-- Edit group -->
+    <string name="edit_group_title">Editar grupo</string>
+    <string name="add_a_person">Añadir una persona</string>
+    <string name="add">Añadir</string>
+    <string name="currency_switch_hint">Al cambiar se convierten todos los importes con el tipo de cambio actual.</string>
+    <string name="converting_amounts">Convirtiendo importes…</string>
+    <string name="save_and_exit">Guardar y salir</string>
+    <string name="remove_member_title">¿Eliminar a %1$s?</string>
+    <string name="remove_member_message">Se eliminarán todos los gastos que pagó %1$s y su parte se quitará de los demás gastos. Esta acción no se puede deshacer.</string>
+    <string name="remove">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="currency_changed_title">Moneda</string>
+    <string name="currency_changed_message">Moneda cambiada a %1$s.</string>
+    <string name="currency_converted_at">Convertido a 1 %1$s = %2$s %3$s</string>
+    <string name="currency_rate_date">(tipo del %1$s)</string>
+    <string name="currency_change_failed">No se pudo cambiar la moneda: %1$s</string>
+    <string name="currency_already_set">Esa ya es la moneda del grupo.</string>
+
+    <!-- Cloud -->
+    <string name="cloud_backup">Copia en la nube</string>
+    <string name="uploading_to_cloud">Subiendo a la nube…</string>
+    <string name="backup_success">¡Copia hecha! Comparte este código para restaurar el grupo en otro dispositivo:\n\n%1$s</string>
+    <string name="backup_failed">La copia falló: %1$s</string>
+    <string name="restore_from_cloud">Restaurar desde la nube</string>
+    <string name="restore_code_prompt">Introduce el código de un grupo respaldado.</string>
+    <string name="share_code">Código para compartir</string>
+    <string name="restore">Restaurar</string>
+    <string name="downloading_group">Descargando grupo…</string>
+    <string name="restore_success">Grupo \"%1$s\" restaurado correctamente.</string>
+    <string name="restore_failed">La restauración falló: %1$s</string>
+
+    <!-- Language picker -->
+    <string name="language">Idioma</string>
+    <string name="language_english">Inglés</string>
+    <string name="language_slovak">Eslovaco</string>
+    <string name="language_czech">Checo</string>
+    <string name="language_spanish">Español</string>
+
+    <!-- Common -->
+    <string name="settings">Ajustes</string>
+    <string name="back">Atrás</string>
+    <string name="appearance">Apariencia</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="ok">OK</string>
+</resources>

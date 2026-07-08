@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Divido</string>
+
+    <!-- Group list -->
+    <string name="groups_title">Skupiny</string>
+    <string name="no_groups_yet">Zatím žádné skupiny</string>
+    <string name="tap_to_create_group">Klepnutím na + vytvoříte první skupinu</string>
+    <string name="add_group">Přidat skupinu</string>
+    <string name="delete_group">Smazat skupinu</string>
+    <string name="more_options">Další možnosti</string>
+
+    <!-- Add group -->
+    <string name="new_group">Nová skupina</string>
+    <string name="group_details">Údaje o skupině</string>
+    <string name="expense_details">Údaje o výdaji</string>
+    <string name="group_name_required_label">Název skupiny *</string>
+    <string name="group_name_label">Název skupiny</string>
+    <string name="group_name_is_required">Název skupiny je povinný</string>
+    <string name="description_optional">Popis (nepovinné)</string>
+    <string name="currency">Měna</string>
+    <string name="members">Členové</string>
+    <string name="member_number">Člen %1$d</string>
+    <string name="add_member">Přidat člena</string>
+    <string name="create_group">Vytvořit skupinu</string>
+
+    <!-- Expenses list -->
+    <string name="expenses_title">Výdaje</string>
+    <string name="no_expenses_yet">Zatím žádné výdaje</string>
+    <string name="tap_to_add_expense">Klepnutím na + přidáte první výdaj</string>
+    <string name="add_expense">Přidat výdaj</string>
+    <string name="edit_group">Upravit skupinu</string>
+    <string name="back_up_to_cloud">Zálohovat do cloudu</string>
+    <string name="balances">Zůstatky</string>
+    <string name="owes">Dluží</string>
+    <string name="is_owed">Má dostat</string>
+    <string name="paid_by_named">Zaplatil(a) %1$s</string>
+    <string name="split_equally">Rozděleno rovnoměrně</string>
+    <string name="split_unequally">Rozděleno nerovnoměrně</string>
+    <string name="split_between">Rozděleno mezi</string>
+    <string name="no_split_details">Žádné podrobnosti o rozdělení.</string>
+    <string name="edit_this_expense">Upravit tento výdaj</string>
+    <string name="delete_expense">Smazat výdaj</string>
+    <string name="expand">Rozbalit</string>
+    <string name="collapse">Sbalit</string>
+    <string name="unknown">Neznámý</string>
+    <string name="gets_from">dostane %1$s od %2$s</string>
+    <string name="pays_to">zaplatí %1$s pro %2$s</string>
+
+    <!-- Add / edit expense -->
+    <string name="add_expense_title">Přidat výdaj</string>
+    <string name="edit_expense_title">Upravit výdaj</string>
+    <string name="description_required_label">Popis *</string>
+    <string name="description_is_required">Popis je povinný</string>
+    <string name="total_amount_label">Celková částka *</string>
+    <string name="enter_valid_amount">Zadejte platnou částku</string>
+    <string name="paid_by">Zaplatil(a)</string>
+    <string name="please_select_who_paid">Vyberte, kdo zaplatil</string>
+    <string name="split_type">Typ rozdělení</string>
+    <string name="equal">Rovnoměrně</string>
+    <string name="unequal">Nerovnoměrně</string>
+    <string name="amount">Částka</string>
+    <string name="rest">zbytek</string>
+    <string name="leave_blank_hint">Ponechte částku prázdnou pro rovnoměrné rozdělení zbytku.</string>
+    <string name="add_expense_button">Přidat výdaj</string>
+    <string name="save_changes">Uložit změny</string>
+    <string name="go_back">Zpět</string>
+
+    <!-- Split validation -->
+    <string name="split_more_than_total">Zadané částky dávají dohromady %1$s, což je více než celková částka %2$s.</string>
+    <string name="split_less_than_total">Částky dávají dohromady %1$s, méně než celková částka %2$s. Ponechte pole prázdné pro rozdělení zbytku, nebo upravte částky.</string>
+    <string name="split_not_equal_total">Částky dávají dohromady %1$s, více než celková částka %2$s.</string>
+
+    <!-- Edit group -->
+    <string name="edit_group_title">Upravit skupinu</string>
+    <string name="add_a_person">Přidat osobu</string>
+    <string name="add">Přidat</string>
+    <string name="currency_switch_hint">Přepnutí převede všechny částky podle aktuálního kurzu.</string>
+    <string name="converting_amounts">Převádím částky…</string>
+    <string name="save_and_exit">Uložit a zavřít</string>
+    <string name="remove_member_title">Odebrat %1$s?</string>
+    <string name="remove_member_message">Všechny výdaje, které %1$s zaplatil(a), budou smazány a jeho/její podíl bude odebrán z ostatních výdajů. Tuto akci nelze vrátit zpět.</string>
+    <string name="remove">Odebrat</string>
+    <string name="cancel">Zrušit</string>
+    <string name="currency_changed_title">Měna</string>
+    <string name="currency_changed_message">Měna změněna na %1$s.</string>
+    <string name="currency_converted_at">Převedeno kurzem 1 %1$s = %2$s %3$s</string>
+    <string name="currency_rate_date">(kurz ze dne %1$s)</string>
+    <string name="currency_change_failed">Nepodařilo se změnit měnu: %1$s</string>
+    <string name="currency_already_set">To už je měna skupiny.</string>
+
+    <!-- Cloud -->
+    <string name="cloud_backup">Záloha do cloudu</string>
+    <string name="uploading_to_cloud">Nahrávám do cloudu…</string>
+    <string name="backup_success">Zálohováno! Sdílejte tento kód pro obnovení skupiny na jiném zařízení:\n\n%1$s</string>
+    <string name="backup_failed">Záloha selhala: %1$s</string>
+    <string name="restore_from_cloud">Obnovit z cloudu</string>
+    <string name="restore_code_prompt">Zadejte kód ze zálohované skupiny.</string>
+    <string name="share_code">Kód pro sdílení</string>
+    <string name="restore">Obnovit</string>
+    <string name="downloading_group">Stahuji skupinu…</string>
+    <string name="restore_success">Skupina \"%1$s\" byla úspěšně obnovena.</string>
+    <string name="restore_failed">Obnovení selhalo: %1$s</string>
+
+    <!-- Language picker -->
+    <string name="language">Jazyk</string>
+    <string name="language_english">Angličtina</string>
+    <string name="language_slovak">Slovenština</string>
+    <string name="language_czech">Čeština</string>
+    <string name="language_spanish">Španělština</string>
+
+    <!-- Common -->
+    <string name="settings">Nastavení</string>
+    <string name="back">Zpět</string>
+    <string name="appearance">Vzhled</string>
+    <string name="theme_system">Systémový</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="ok">OK</string>
+</resources>
